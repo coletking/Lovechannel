@@ -1,0 +1,31 @@
+.react-datepicker {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .react-datepicker__header {
+    background-color: #6E5DC6;
+    border-bottom: none;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+  
+  .react-datepicker__current-month,
+  .react-datepicker__day-name {
+    color: white;
+  }
+  
+  .react-datepicker__day--selected,
+  .react-datepicker__day--keyboard-selected {
+    background-color: #6E5DC6;
+    color: white;
+  }
+  
+  .react-datepicker__day--today {
+    font-weight: bold;
+  }
+  
+  .react-datepicker__day:hover {
+    background-color: #f0f0f0;
+  }

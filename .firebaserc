@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "lovechannel-app",
+    "staging": "lovechannel-stagging"
+  }
+}
