@@ -54,14 +54,14 @@ const ContentMenu= ({uploadCount, handleClick, selected, setSelected}:Props) => 
         <MdAdUnits  className="mr-2" />
         <span>Adverts</span>
       </button>
-
+{/* 
       <button
         className={`flex items-center text-[0.7rem] md:text-[1rem] px-3 md:px-4 py-2 rounded-full whitespace-nowrap ${selected === 'settings' ? 'bg-purple-500 text-white' : 'border'}`}
         onClick={() => handleClick('settings')}
       >
         <FaCog className="mr-2" />
         <span>Settings</span>
-      </button>
+      </button> */}
       <button
         className={`flex items-center text-[0.7rem] md:text-[1rem] px-3 md:px-4 py-2 rounded-full whitespace-nowrap ${selected === 'message' ? 'bg-purple-500 text-white' : 'border'}`}
         onClick={() => handleClick('message')}

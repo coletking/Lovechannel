@@ -90,7 +90,7 @@ const ContentCards: React.FC<ContentCardsProps> = ({
   };
 
 
-
+console.log(data)
   return (
     <div className="w-full">
       {selectedContent && openPerformace && selectedContent.userid === user?.id && (
@@ -157,14 +157,14 @@ const ContentCards: React.FC<ContentCardsProps> = ({
               )}
             </div>
             <div className="md:flex justify-start items-start w-full p-2">
-              <div className="mr-4 mb-2">
+              {/* <div className="mr-4 mb-2">
                 <img
                   src={content.channelpaload?.channelLogo[0]}
                   loading="lazy"
-                  alt="user image"
+                  alt="channel user"
                   className="h-[2.5rem] w-[3rem] rounded-full"
                 />
-              </div>
+              </div> */}
               <div className="w-full">
                 <div className="text-purple-800 text-base font-semibold font-['Poppins'] leading-normal mb-2">
                   {content.title}

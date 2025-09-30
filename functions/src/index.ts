@@ -98,12 +98,10 @@ app.use("/v1/transaction", transactionRouter());
 app.use("/v1/emarket", EmarketRouter());
 app.use("/v1/admin/advert", AdvertRouter()); // Fixed typo: was "/vi/advert"
 
-// Initialize seeding on startup (optional - runs automatically with middleware)
 async function initializeApp() {
   try {
     console.log('🚀 Initializing application...');
     
-    // Run seeding on startup (optional)
     const seedResult = await initializeSeeding();
     console.log('✅ Seeding initialization completed:', seedResult);
     
@@ -116,7 +114,7 @@ async function initializeApp() {
 
 const PORT = 3000;
 
-// Option 1: Initialize seeding before starting server
+
 initializeApp().then(() => {
   app.listen(PORT, () => {
     console.log(`✅ Server running on port ${PORT}`);
