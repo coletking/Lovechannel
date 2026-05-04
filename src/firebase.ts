@@ -1,5 +1,6 @@
 
 
+
 import { initializeApp, getApp, getApps } from "firebase/app";
 import { getStorage } from 'firebase/storage';
 import { getFirestore } from 'firebase/firestore';
@@ -7,12 +8,12 @@ import { Auth, getAuth } from 'firebase/auth';
 
 // Define Firebase configuration from environment variables
 const FirebaseApp = {
-  apiKey: "AIzaSyBqZFIJb9hh-R0IJ0UlHU3FbV_GGotIUv4",
-  authDomain: "lovechannel-stagging.firebaseapp.com",
-  projectId: "lovechannel-stagging",
-  storageBucket: "lovechannel-stagging.appspot.com",
-  messagingSenderId: "7835997190",
-  appId: "1:7835997190:web:91efab57963261bbc69f87"
+  apiKey: "AIzaSyANztHFYiUlTsYGF016j1OKPiImwozgrEg",
+  authDomain: "lovechannel-app.firebaseapp.com",
+  projectId: "lovechannel-app",
+  storageBucket: "lovechannel-app.appspot.com",
+  messagingSenderId: "371045257598",
+  appId: "1:371045257598:web:141e335049ae3678a4232f"
 };
 
 let firebaseApp;
@@ -54,8 +55,7 @@ const initializeFirebase = () => {
 initializeFirebase();
 
 
-initializeFirebase();
-const baseURL = "http://localhost:3000/"
-const paystack = "pk_test_48256157c6cfb8b7b21cec71d0eeb4c699318218"
-export { auth,storage, database, baseURL , paystack};
-
+const baseURL = "https://us-central1-lovechannel-app.cloudfunctions.net/api/"
+const paystack = "pk_live_9266a6f401b30dcf10857976c69476c867f2b072"
+export { auth,storage, database , baseURL, paystack};
+;
